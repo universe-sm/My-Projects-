@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c&family=Merienda:wght@300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    background-image:url("images/img1.jpg");
+    background-size: cover;
+}
+
+.main{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width:95vw;
+    height:95vh;
+}
+
+.container{
+    height:70%;
+    width:50%;
+    background-color:rgb(195, 222, 255,0.4);
+    border-radius: 20px;
+    font-family: "M PLUS Rounded 1c", sans-serif;
+    font-size:100px;
+    text-align: center;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border:1.5px solid rgb(135, 195, 240);
+    color: rgb(4, 84, 90);
+    box-shadow: 5px 5px 0px rgba(48, 86, 130, 0.87);
+}

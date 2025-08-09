@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+body {
+    background-image: url("images/netflix.jpg");
+    margin: 0;
+    background-blend-mode: overlay;
+}
+
+
+.main {
+    display: flex;
+    text-align: center;
+    background-image: url("images/netflix.jpg");
+    width: 100vw;
+    height: 100vh;
+    background-size: cover;
+    filter: brightness(1);
+    font-family: 'Bebas Neue', sans-serif;
+
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+}
+
+.lang {
+    position: absolute;
+    left: 890px;
+}
+
+select {
+    width: 130px;
+    height: 40px;
+    background-color: rgb(0, 0, 0, 0.4);
+    color: white;
+    border-radius: 5px;
+    font-size: 20px;
+    padding-left: 10px;
+
+}
+
+select:hover {
+    border: 2px solid white;
+}
+
+.b2 {
+    width: 80px;
+    height: 35px;
+    background-color: red;
+    color: white;
+    border: 2px solid red;
+    border-radius: 5px;
+}
+
+.box {
+    position: absolute;
+    width: 575px;
+    height: 140px;
+    font-size: 50px;
+    color: white;
+    top: 180px;
+    left: 340px;
+
+}
+
+.text {
+    position: absolute;
+    left: 130px;
+    color: rgb(255, 0, 0);
+    font-size: 40px;
+    font-weight: bold;
+}
+
+input {
+    width: 350px;
+    height: px;
+    background-color: rgb(0, 0, 0, 0.5);
+    color: white;
+    padding: 20px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 1px solid white;
+}
+
+input:hover {
+    outline: 2px solid white;
+}
+
+.b1 {
+    width: 165px;
+    height: 60px;
+    background-color: red;
+    border: 2px solid red;
+    border-radius: 10px;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+.container {
+    background: linear-gradient(to bottom, rgb(3, 3, 57)1%, rgb(0, 0, 0)80%);
+    width: 100vw;
+    height: 100vh;
+    border-top-left-radius: 20%;
+    border-top-right-radius: 20%;
+    border-top: 5px solid red;
+    display: flex;
+    flex-direction: column;
+}
+
+.container2 {
+    background-color: black;
+    width: 100vw;
+    height: 85vh;
+
+}
+
+.container3 {
+    background-color: black;
+    width: 100vw;
+    height: 120vh;
+
+}
+
+.container4 {
+    background-color: black;
+    width: 100vw;
+    height: 150vh;
+
+}
+
+.box2 {
+
+    width: 1000px;
+    height: 310px;
+    position: absolute;
+    top: 720px;
+    left: 130px;
+    padding: 10px;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.image {
+    width: 200px;
+    height: 285px;
+    border-radius: 15px;
+}
+
+
+.trend {
+    height: 100px;
+    width: 200px;
+    color: white;
+    font-size: 30px;
+    position: absolute;
+    left: 120px;
+    top: 680px;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+.box3 {
+    width: 1000px;
+    height: 310px;
+    position: absolute;
+    top: 1190px;
+    left: 130px;
+    padding: 20px;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
+}
+
+.b3 {
+    width: 230px;
+    height: 285px;
+    border-radius: 15px;
+    background: linear-gradient(to bottom, rgb(2, 2, 61)1%, rgb(30, 1, 43)80%);
+    padding: 20px;
+
+}
+
+.trend2 {
+    height: 100px;
+    width: 300px;
+    color: white;
+    font-size: 30px;
+    position: absolute;
+    left: 150px;
+    top: 1150px;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.box4 {
+    width: 1000px;
+    height: 600px;
+    position: absolute;
+    top: 1700px;
+    left: 130px;
+    padding: 20px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.b4 {
+    height: 30px;
+    width: 935px;
+    background-color: rgb(50, 50, 50);
+    padding: 30px;
+    font-size: 30px;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.trend3 {
+    height: 100px;
+    width: 390px;
+    color: white;
+    font-size: 30px;
+    position: absolute;
+    left: 150px;
+    top: 1670px;
+    font-family: 'Bebas Neue', sans-serif;
+
+}
+
+.box5 {
+    width: 1000px;
+    height: 600px;
+    position: absolute;
+    top: 2400px;
+    left: 130px;
+    padding: 30px;
+    color: white;
+     font-family: 'Bebas Neue', sans-serif;
+
+}
+
+.tree {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+
+}
+
+.email2 {
+    width: 500px;
+    height: 10px;
+    border-radius: 3px;
+}
+
+.b5 {
+    width: 200px;
+    height:48px;
+    background-color: red;
+    border: 2px solid red;
+    border-radius: 3px;
+    font-size: 22px;
+    color: white;
+    font-weight: bold;
+}
+
+.c3{
+    text-decoration: underline;
+}
+
+.l1 {
+    width: 200px;
+    height: 200px;
+    border-radius: 15px;
+    padding:20px;
+    line-height:35px;
+    text-decoration: underline;
+
+}
+
+.c4{
+    display: flex;
+    flex-direction: row;
+}
+.lang1{
+    position:absolute;
+
+}
+
+.s1{
+    width:120px;
+    height:30px;
+    font-size:15px;
+}
